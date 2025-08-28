@@ -4,92 +4,81 @@ const emailtemplate = `<!DOCTYPE html>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>TrustVault Notification</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
     <style>
+      body {
+        background-color: #f4f7f6;
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 2rem;
+      }
       .page {
-        background: white;
-        height: 32rem;
-        width: 22rem;
+        background: #ffffff;
+        max-width: 600px;
         margin: auto;
-        border: 2px solid black;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        overflow: hidden;
       }
       .heading {
-        background: linear-gradient(269.82deg, #09c6f9 -14.77%, #045de9 69.37%);
-        height: 10%;
+        background: #007bff;
         color: white;
-        font-weight: bolder;
-        font-size: large;
-        font-family: Verdana, Geneva, Tahoma, sans-serif;
-        display: flex;
-        justify-content: flex-start;
-        align-items: center;
+        padding: 20px;
+        text-align: center;
       }
-      .a {
-        margin-left: 0.75rem;
-        margin-top: 0.7rem;
-      }
-      .logo {
-        margin-left: 0.8rem;
-        margin-top: 0.5rem;
+      .heading .a {
+        font-size: 24px;
+        font-weight: 600;
+        margin: 0;
       }
       .content {
-        font-family: Verdana, Geneva, Tahoma, sans-serif;
-        padding-left: 1rem;
-        padding-top: 2rem;
-        font-weight: bolder;
+        padding: 30px;
+        color: #333333;
+        line-height: 1.6;
+        text-align: center;
       }
       .logo2 {
-        margin-left: 1.8rem;
+        text-align: center;
+        padding: 20px;
       }
       .loginbutton {
-        font-family: Verdana, Geneva, Tahoma, sans-serif;
-        font-size: larger;
-        font-weight: bolder;
-        color: white;
-        background: #045de9;
-        width: 25%;
-        height: 8%;
-        border-radius: 10px;
-        text-align: center;
-        padding-top: 0.75rem;
-        margin: auto;
+        display: inline-block;
+        font-size: 16px;
+        font-weight: 600;
+        color: white !important;
+        background: #007bff;
+        padding: 12px 24px;
+        border-radius: 5px;
+        text-decoration: none;
+        margin-top: 20px;
+        transition: background-color 0.3s;
       }
       .loginbutton:hover {
-        cursor: pointer;
+        background-color: #0056b3;
       }
     </style>
   </head>
-  <body style="background: whitesmoke; min-height: 35rem;padding: 2rem">
+  <body>
     <div class="page">
       <div class="heading">
-        <div class="logo">
-          <img
-            src="http://drive.google.com/uc?export=view&id=1Yi02wWxCu7e5i8L5LCtCI68jVuegDBcB"
-            height="32px"
-            width="32px"
-            alt=""
-          />
-        </div>
         <div class="a">TrustVault</div>
       </div>
       <div class="content">
-        Hey User Please Once Login to your TrustVault account.<br /><br />
-        It is just for the status verification
+        <h2>Action Required</h2>
+        <p>Hey User, please log in to your TrustVault account for status verification.</p>
       </div>
       <div class="logo2">
         <img
           src="http://drive.google.com/uc?export=view&id=1JfcJDk0GxJ_5XX984OWq_hnnkBypHQhP"
-          height="250"
-          width="300"
-          alt=""
+          height="180"
+          alt="Illustration"
         />
       </div>
-      <div class="loginbutton">
-        <a
-          href="{{url}}"
-          style="text-decoration: none; color: white"
-          >LOGIN</a
-        >
+      <div style="text-align: center; padding-bottom: 30px;">
+        <a href="{{url}}" class="loginbutton">LOGIN</a>
       </div>
     </div>
   </body>
@@ -102,101 +91,87 @@ const emailtemplate2 = `<!DOCTYPE html>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>TrustVault Alert</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
       body {
-        /* background: linear-gradient(269.82deg, #09c6f9 -14.77%, #045de9 69.37%); */
-        background: lightgrey;
-        padding: 32px;
+        background-color: #f4f7f6;
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 2rem;
       }
       .page {
-        background: white;
-        height: 32rem;
-        width: 22rem;
+        background: #ffffff;
+        max-width: 600px;
         margin: auto;
-        border: 2px solid black;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        overflow: hidden;
       }
       .heading {
-        background: linear-gradient(269.82deg, #09c6f9 -14.77%, #045de9 69.37%);
-        height: 10%;
+        background: #dc3545;
         color: white;
-        font-weight: bolder;
-        font-size: large;
-        font-family: Verdana, Geneva, Tahoma, sans-serif;
-        display: flex;
-        justify-content: flex-start;
-        align-items: center;
+        padding: 20px;
+        text-align: center;
       }
-      .a {
-        margin-left: 0.75rem;
-        margin-top: 0.7rem;
-      }
-      .logo {
-        margin-left: 0.8rem;
-        margin-top: 0.5rem;
+      .heading .a {
+        font-size: 24px;
+        font-weight: 600;
+        margin: 0;
       }
       .content {
-        font-family: Verdana, Geneva, Tahoma, sans-serif;
-        padding-left: 1rem;
-        padding-top: 2rem;
-        font-weight: bolder;
+        padding: 30px;
+        color: #333333;
+        line-height: 1.6;
+        text-align: center;
+      }
+      .alert-text {
+        color: #dc3545;
+        font-weight: 700;
       }
       .logo2 {
-        margin-left: 1.8rem;
+        text-align: center;
+        padding: 20px;
       }
       .loginbutton {
-        font-family: Verdana, Geneva, Tahoma, sans-serif;
-        font-size: larger;
-        font-weight: bolder;
-        color: white;
-        background: #045de9;
-        width: 25%;
-        height: 8%;
-        border-radius: 10px;
-        text-align: center;
-        padding-top: 0.75rem;
-        margin: auto;
+        display: inline-block;
+        font-size: 16px;
+        font-weight: 600;
+        color: white !important;
+        background: #007bff;
+        padding: 12px 24px;
+        border-radius: 5px;
+        text-decoration: none;
+        margin-top: 20px;
+        transition: background-color 0.3s;
       }
       .loginbutton:hover {
-        cursor: pointer;
+        background-color: #0056b3;
       }
     </style>
   </head>
-  <body style="background: lightgrey">
+  <body>
     <div class="page">
       <div class="heading">
-        <div class="logo">
-          <img
-            src="http://drive.google.com/uc?export=view&id=1Yi02wWxCu7e5i8L5LCtCI68jVuegDBcB"
-            height="32px"
-            width="32px"
-            alt=""
-          />
-        </div>
         <div class="a">TrustVault</div>
       </div>
       <div class="content">
-        <b style="color: red">Alert!!</b> Please Once Login to your TrustVault
-        account.<br /><br />
-        <b style="color: red; font-weight: bolder"
-          >Else your TrustVault data will be sent to nominees</b
-        ><br /><br />
-        It is just for the status verification
+        <h2 class="alert-text">Urgent Alert!</h2>
+        <p>Please log in to your TrustVault account immediately.</p>
+        <p class="alert-text">Failure to do so will result in your TrustVault data being sent to your nominees.</p>
+        <p>This is for status verification.</p>
       </div>
       <div class="logo2">
         <img
           src="http://drive.google.com/uc?export=view&id=1JfcJDk0GxJ_5XX984OWq_hnnkBypHQhP"
-          height="220"
-          width="280"
-          alt=""
+          height="150"
+          alt="Illustration"
         />
       </div>
-      <div class="loginbutton">
-        <a
-          href="{{url}}"
-          style="text-decoration: none; color: white"
-          >LOGIN</a
-        >
+      <div style="text-align: center; padding-bottom: 30px;">
+        <a href="{{url}}" class="loginbutton">LOGIN</a>
       </div>
     </div>
   </body>
@@ -209,100 +184,82 @@ const emailtemplate3 = `<!DOCTYPE html>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Nominee Notification</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
     <style>
       body {
-        /* background: linear-gradient(269.82deg, #09c6f9 -14.77%, #045de9 69.37%); */
-        background: lightgrey;
-        padding: 32px;
+        background-color: #f4f7f6;
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 2rem;
       }
       .page {
-        background: white;
-        height: 32rem;
-        width: 22rem;
+        background: #ffffff;
+        max-width: 600px;
         margin: auto;
-        border: 2px solid black;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        overflow: hidden;
       }
       .heading {
-        background: linear-gradient(269.82deg, #09c6f9 -14.77%, #045de9 69.37%);
-        height: 10%;
+        background: #28a745;
         color: white;
-        font-weight: bolder;
-        font-size: large;
-        font-family: Verdana, Geneva, Tahoma, sans-serif;
-        display: flex;
-        justify-content: flex-start;
-        align-items: center;
+        padding: 20px;
+        text-align: center;
       }
-      .a {
-        margin-left: 0.75rem;
-        margin-top: 0.7rem;
-      }
-      .logo {
-        margin-left: 0.8rem;
-        margin-top: 0.5rem;
+      .heading .a {
+        font-size: 24px;
+        font-weight: 600;
+        margin: 0;
       }
       .content {
-        font-family: Verdana, Geneva, Tahoma, sans-serif;
-        padding-left: 1rem;
-        padding-top: 2rem;
-        font-weight: bolder;
+        padding: 30px;
+        color: #333333;
+        line-height: 1.6;
+        text-align: center;
       }
       .logo2 {
-        margin-left: 1.8rem;
+        text-align: center;
+        padding: 20px;
       }
       .loginbutton {
-        font-family: Verdana, Geneva, Tahoma, sans-serif;
-        font-size: larger;
-        font-weight: bolder;
-        color: white;
-        background: #045de9;
-        width: 25%;
-        height: 8%;
-        border-radius: 10px;
-        text-align: center;
-        padding-top: 0.75rem;
-        margin: auto;
+        display: inline-block;
+        font-size: 16px;
+        font-weight: 600;
+        color: white !important;
+        background: #28a745;
+        padding: 12px 24px;
+        border-radius: 5px;
+        text-decoration: none;
+        margin-top: 20px;
+        transition: background-color 0.3s;
       }
       .loginbutton:hover {
-        cursor: pointer;
+        background-color: #218838;
       }
     </style>
   </head>
-  <body style="background: lightgrey">
+  <body>
     <div class="page">
       <div class="heading">
-        <div class="logo">
-          <img
-            src="http://drive.google.com/uc?export=view&id=1Yi02wWxCu7e5i8L5LCtCI68jVuegDBcB"
-            height="32px"
-            width="32px"
-            alt=""
-          />
-        </div>
         <div class="a">TrustVault</div>
       </div>
       <div class="content">
-        Hey!! {{username}} kept you as a nominee for his vault in our website<br /><br />
-        <b style="color: red; font-weight: bolder"
-          >Click on the below open button to see the data</b
-        ><br /><br />
-        And verify yourself to see the data
+        <h2>You are a Nominee</h2>
+        <p>Hey! {{username}} has nominated you to receive a vault on our website.</p>
+        <p>Click the button below to verify your identity and access the data.</p>
       </div>
       <div class="logo2">
         <img
           src="http://drive.google.com/uc?export=view&id=1JfcJDk0GxJ_5XX984OWq_hnnkBypHQhP"
-          height="220"
-          width="280"
-          alt=""
+          height="150"
+          alt="Illustration"
         />
       </div>
-      <div class="loginbutton">
-        <a
-          href="{{url}}"
-          style="text-decoration: none; color: white"
-          >OPEN</a
-        >
+      <div style="text-align: center; padding-bottom: 30px;">
+        <a href="{{url}}" class="loginbutton">OPEN VAULT</a>
       </div>
     </div>
   </body>
@@ -315,95 +272,83 @@ const emailtemplate4 = `<!DOCTYPE html>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Your One-Time Password</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
       body {
-        /* background: linear-gradient(269.82deg, #09c6f9 -14.77%, #045de9 69.37%); */
-        background: lightgrey;
-        padding: 32px;
+        background-color: #f4f7f6;
+        font-family: 'Poppins', sans-serif;
+        margin: 0;
+        padding: 2rem;
       }
       .page {
-        background: white;
-        height: 32rem;
-        width: 22rem;
+        background: #ffffff;
+        max-width: 600px;
         margin: auto;
-        border: 2px solid black;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        overflow: hidden;
       }
       .heading {
-        background: linear-gradient(269.82deg, #09c6f9 -14.77%, #045de9 69.37%);
-        height: 10%;
+        background: #17a2b8;
         color: white;
-        font-weight: bolder;
-        font-size: large;
-        font-family: Verdana, Geneva, Tahoma, sans-serif;
-        display: flex;
-        justify-content: flex-start;
-        align-items: center;
+        padding: 20px;
+        text-align: center;
       }
-      .a {
-        margin-left: 0.75rem;
-        margin-top: 0.7rem;
-      }
-      .logo {
-        margin-left: 0.8rem;
-        margin-top: 0.5rem;
+      .heading .a {
+        font-size: 24px;
+        font-weight: 600;
+        margin: 0;
       }
       .content {
-        font-family: Verdana, Geneva, Tahoma, sans-serif;
-        padding-left: 1rem;
-        padding-top: 2rem;
-        font-weight: bolder;
+        padding: 30px;
+        color: #333333;
+        line-height: 1.6;
+        text-align: center;
+      }
+      .otp-container {
+        background-color: #e9ecef;
+        border-radius: 5px;
+        padding: 15px;
+        font-size: 24px;
+        font-weight: 700;
+        letter-spacing: 5px;
+        text-align: center;
+        margin: 20px auto;
+        max-width: 200px;
+      }
+      .warning-text {
+        color: #dc3545;
+        font-weight: 600;
       }
       .logo2 {
-        margin-left: 1.8rem;
-      }
-      .loginbutton {
-        font-family: Verdana, Geneva, Tahoma, sans-serif;
-        font-size: larger;
-        font-weight: bolder;
-        color: white;
-        background: #045de9;
-        width: 30%;
-        height: 8%;
-        border-radius: 10px;
         text-align: center;
-        padding-top: 0.75rem;
-        margin: auto;
-      }
-      .loginbutton:hover {
-        cursor: pointer;
+        padding: 20px;
       }
     </style>
   </head>
-  <body style="background: lightgrey">
+  <body>
     <div class="page">
       <div class="heading">
-        <div class="logo">
-          <img
-            src="http://drive.google.com/uc?export=view&id=1Yi02wWxCu7e5i8L5LCtCI68jVuegDBcB"
-            height="32px"
-            width="32px"
-            alt=""
-          />
-        </div>
         <div class="a">TrustVault</div>
       </div>
       <div class="content">
-        Hey!! Below is the otp requested by you<br /><br />
-        <b style="color: red; font-weight: bolder">Don't Share with anyone</b
-        ><br /><br />
-        If not you requested otp let us know
+        <h2>Your One-Time Password (OTP)</h2>
+        <p>Here is the OTP you requested. Please use it to complete your action.</p>
+        <div class="otp-container">
+          {{otp}}
+        </div>
+        <p class="warning-text">Do not share this OTP with anyone.</p>
+        <p>If you did not request this, please let us know immediately.</p>
       </div>
-      <div class="logo2">
+       <div class="logo2">
         <img
           src="http://drive.google.com/uc?export=view&id=1JfcJDk0GxJ_5XX984OWq_hnnkBypHQhP"
-          height="220"
-          width="280"
-          alt=""
+          height="120"
+          alt="Illustration"
         />
-      </div>
-      <div class="loginbutton">
-        <b style="text-decoration: none; color: white">{{otp}}</b>
       </div>
     </div>
   </body>
